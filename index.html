@@ -111,15 +111,49 @@
         button:hover {
             background-color: #e63e5d;
         }
+        .partners-footer {
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px dashed #dfe6e9;
+            text-align: center;
+        }
+        .partners-title {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: #636e72;
+            margin-bottom: 10px;
+        }
+        .partners-links {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .partner-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 14px;
+            background-color: #fff0f3;
+            color: #ff4b6e;
+            border: 1px solid #ffd6de;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+        .partner-pill:hover {
+            background-color: #ff4b6e;
+            color: #ffffff;
+            border-color: #ff4b6e;
+            transform: translateY(-1px);
+        }
     </style>
 </head>
 <body>
-    <nav>
-<a href="https://nicolascesarino36-max.github.io/site-geeklov">Nicolas Cesarino Cadastro</a>
-<a href="https://melo2607.github.io/geeklove/">Gabriel Melo cadastro</a>
-
-
-    </nav>
 
 <div class="card">
     <div class="header">
@@ -174,7 +208,7 @@
         </div>
 
         <div class="form-group">
-            <label for="musica">Estilo musical favorito *</label>''
+            <label for="musica">Estilo musical favorito *</label>
             <select id="musica" name="musica" required>
                 <option value="" disabled selected>Selecione um estilo...</option>
                 <option value="Rock / Metal">Rock / Metal</option>
@@ -205,6 +239,18 @@
 
         <button type="submit">Criar Conta</button>
     </form>
+
+    <div class="partners-footer">
+        <div class="partners-title">Comunidade Geeklove</div>
+        <div class="partners-links">
+            <a href="https://melo2607.github.io/geeklove/" target="_blank" rel="noopener noreferrer" class="partner-pill">
+                ❤️ Geeklove Melo
+            </a>
+            <a href="https://nicolascesarino36-max.github.io/site-geeklov/" target="_blank" rel="noopener noreferrer" class="partner-pill">
+                🤓 Geeklov Nicolas
+            </a>
+        </div>
+    </div>
 </div>
 
 </body>
