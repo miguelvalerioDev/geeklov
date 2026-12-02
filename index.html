@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geeklove - Cadastro</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f5f7;
+            color: #2d3436;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 480px;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+        .logo-text {
+            font-size: 28px;
+            font-weight: 800;
+            color: #ff4b6e;
+            letter-spacing: -0.5px;
+        }
+        .logo-text span {
+            color: #2d3436;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #636e72;
+        }
+        .section-title {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #ff4b6e;
+            margin: 20px 0 12px;
+            font-weight: 700;
+            border-bottom: 1px solid #f1f2f6;
+            padding-bottom: 4px;
+        }
+        .form-group {
+            margin-bottom: 14px;
+        }
+        .row {
+            display: flex;
+            gap: 12px;
+        }
+        .row .form-group {
+            flex: 1;
+        }
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #2d3436;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1.5px solid #dfe6e9;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: border-color 0.2s;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #ff4b6e;
+        }
+        textarea {
+            resize: vertical;
+            min-height: 70px;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: #ff4b6e;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 16px;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #e63e5d;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+<a href="https://nicolascesarino36-max.github.io/site-geeklov">Nicolas Cesarino Cadastro</a>
+<a href="https://melo2607.github.io/geeklove/">Gabriel Melo cadastro</a>
+
+
+    </nav>
+
+<div class="card">
+    <div class="header">
+        <div class="logo">
+            <!-- Logo Geeklove SVG -->
+            <svg width="42" height="42" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 56C32 56 8 40.5 8 22.5C8 14.5 14.5 8 22.5 8C27.2 8 31.3 10.2 32 13.5C32.7 10.2 36.8 8 41.5 8C49.5 8 56 14.5 56 22.5C56 40.5 32 56 32 56Z" fill="#FF4B6E"/>
+                <!-- Óculos Geek -->
+                <rect x="13" y="21" width="16" height="12" rx="3" fill="#2D3436"/>
+                <rect x="35" y="21" width="16" height="12" rx="3" fill="#2D3436"/>
+                <rect x="29" y="25" width="6" height="3" fill="#2D3436"/>
+                <!-- Lentes / Reflexo -->
+                <rect x="15" y="23" width="12" height="8" rx="1.5" fill="#74B9FF"/>
+                <rect x="37" y="23" width="12" height="8" rx="1.5" fill="#74B9FF"/>
+                <rect x="17" y="24" width="3" height="3" fill="#FFFFFF"/>
+                <rect x="39" y="24" width="3" height="3" fill="#FFFFFF"/>
+            </svg>
+            <div class="logo-text">Geek<span>love</span></div>
+        </div>
+        <p class="subtitle">Encontre seu Player 2 pelo seu gosto cultural</p>
+    </div>
+
+    <form action="salvar.php" method="POST">
+        <div class="section-title">Dados Básicos</div>
+        
+        <div class="row">
+            <div class="form-group" style="flex: 2;">
+                <label for="nome">Nome ou Apelido *</label>
+                <input type="text" id="nome" name="nome" placeholder="Ex: Alex" required>
+            </div>
+            <div class="form-group" style="flex: 1;">
+                <label for="idade">Idade *</label>
+                <input type="number" id="idade" name="idade" min="18" max="99" placeholder="24" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="senha">Senha *</label>
+            <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+        </div>
+
+        <div class="section-title">Seu DNA Cultural</div>
+
+        <div class="form-group">
+            <label for="filme">Filme favorito *</label>
+            <input type="text" id="filme" name="filme" placeholder="Ex: Interestelar, Senhor dos Anéis..." required>
+        </div>
+
+        <div class="form-group">
+            <label for="musica">Estilo musical favorito *</label>''
+            <select id="musica" name="musica" required>
+                <option value="" disabled selected>Selecione um estilo...</option>
+                <option value="Rock / Metal">Rock / Metal</option>
+                <option value="Indie / Alternativo">Indie / Alternativo</option>
+                <option value="Pop / Synthwave">Pop / Synthwave</option>
+                <option value="Lo-fi / Trilhas Sonoras">Lo-fi / Trilhas Sonoras</option>
+                <option value="Hip-Hop / Rap">Hip-Hop / Rap</option>
+                <option value="MPB / Samba">MPB / Samba</option>
+                <option value="Eletrônica">Eletrônica</option>
+                <option value="K-Pop / J-Rock">K-Pop / J-Rock</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="livro">Livro ou HQ favorita *</label>
+            <input type="text" id="livro" name="livro" placeholder="Ex: Duna, O Guia do Mochileiro das Galáxias..." required>
+        </div>
+
+        <div class="form-group">
+            <label for="serie">Série, Anime ou Jogo favorito</label>
+            <input type="text" id="serie" name="serie" placeholder="Ex: Dark, Cowboy Bebop, The Witcher...">
+        </div>
+
+        <div class="form-group">
+            <label for="bio">Bio rápida (opcional)</label>
+            <textarea id="bio" name="bio" placeholder="Fale um pouco sobre suas referências nerds..."></textarea>
+        </div>
+
+        <button type="submit">Criar Conta</button>
+    </form>
+</div>
+
+</body>
+</html>
